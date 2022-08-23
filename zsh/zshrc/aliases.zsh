@@ -20,7 +20,7 @@ t2si() {
     uv run --project ~/code/trackma python  ~/tools/trackma2syncplay/trackma2syncplay.py --include "$@"
 }
 
-alias tracc="~/code/tracc/target/debug/tracc"
+alias tracc="~/code/tracc/target/release/tracc"
 
 # atop with a focus on memory usage analysis
 # -l: reduzed header size

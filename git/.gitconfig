@@ -55,7 +55,7 @@
 	autosetuprebase = always
 
 [push]
-	default = simple
+	default = upstream
 	autoSetupRemote = true
 
 [gc]

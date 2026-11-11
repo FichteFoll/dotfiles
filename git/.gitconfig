@@ -91,8 +91,12 @@
 	pager = delta
 
 [delta]
+	# The default `auto` passes `--quit-if-one-screen` to `less`,
+	# which prints short output inline instead of in the alternate screen.
+	paging = always
 	line-numbers = true
 	minus-style = syntax auto
+	navigate = true
 	# side-by-side = true
 
 [interactive]

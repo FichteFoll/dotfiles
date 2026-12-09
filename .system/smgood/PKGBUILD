@@ -1,7 +1,7 @@
 # Maintainer: FichteFoll <fichtefoll2@googlemail.com>
 pkgname=smgood
-pkgver=7.1.0
-pkgrel=1
+pkgver=7.2.0
+pkgrel=2
 pkgdesc="Systemd tmpfiles configuration to create a FIFO at /run/tcpdump/genshin"
 arch=('any')
 license=('none')
@@ -9,7 +9,7 @@ depends=('systemd' 'tcpdump')
 makedepends=('git' 'go')
 # Adjust path as needed.
 source=(
-  "${pkgname}"::git+file:///home/fichte/code/%23mirror/smgood#commit=d6838f7663aa90b0e28585d33c7f23016203884e
+  "${pkgname}"::git+file:///home/fichte/code/%23mirror/smgood#commit=3feee599eb5010001d3a220875e6724d3e7c2917
   smgood.conf
   tcpdump-genshin
   smgood-epochd.service

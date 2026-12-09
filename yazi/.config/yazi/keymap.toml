@@ -103,6 +103,14 @@ on = "T"
 run = 'shell --orphan -- alacritty --working-directory "$PWD"'
 desc = "Open Alacritty here"
 
+[[mgr.prepend_keymap]]
+on  = "<C-n>"
+run = "shell -- dragon-drop %s"
+
+[[mgr.prepend_keymap]]
+on  = "<C-N>"
+run = "shell -- dragon-drop -A -x %s"
+
 ###[ relative motions ]###
 [[mgr.prepend_keymap]]
 on = [ "1" ]

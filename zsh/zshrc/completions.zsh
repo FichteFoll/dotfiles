@@ -84,6 +84,7 @@ _sync-asroot-section() {
     return ret
 }
 compdef _sync-asroot sync-asroot
+zstyle ':completion:*:*:sync-asroot:*:values' ignored-patterns '*-debug'
 
 # Third-party packages for auto competions
 # - zsh-autosuggestions: fish-like auto completions

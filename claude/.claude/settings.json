@@ -4,7 +4,10 @@
     "CLAUDE_CODE_ENABLE_TODO_TOOLS": "1"
   },
   "permissions": {
-    "defaultMode": "default"
+    "defaultMode": "auto",
+    "allow": [
+      "Read(//data/Images/Screenshots/**)"
+    ]
   },
   "model": "opus",
   "hooks": {

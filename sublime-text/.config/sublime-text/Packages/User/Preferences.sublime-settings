@@ -51,7 +51,9 @@
 		"*.egg-info",
 		".tox",
 		".venv*",
-		".pytest_cache"
+		".pytest_cache",
+		".worktrees",
+		".claude/worktrees",
 	],
 	"font_face": "Atkinson Hyperlegible Mono Regular",
 	"font_size": 11,

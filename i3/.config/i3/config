@@ -285,6 +285,7 @@ for_window [class="qpwgraph"] floating enable
 for_window [class="Steam" title="Steam - News"] floating enable
 for_window [class="Sxiv"] floating enable
 for_window [class="teams-for-linux" title="Teams for Linux - Screen is being shared"] floating enable
+for_window [class="teams-for-linux" title="^Meeting compact view "] floating enable
 for_window [class="Thunderbird" instance="Calendar"] floating enable
 for_window [class="Thunderbird" window_role="EventDialog"] floating enable
 for_window [class="Yad"] floating enable

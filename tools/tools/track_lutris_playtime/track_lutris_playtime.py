@@ -14,11 +14,11 @@ of the previously recorded entry
 in case there is a gap.
 """
 
-import sqlite3
-from typing import NamedTuple
-import time
 import csv
+import sqlite3
+import time
 from pathlib import Path
+from typing import NamedTuple
 
 DB_PATH = Path("~/.local/share/lutris/pga.db").expanduser()
 DATA_PATH = Path(__file__).parent / "data"
@@ -51,7 +51,6 @@ def dump(rows: list[GameInfo]) -> None:
 
 
 def dump_row(date: str, row: GameInfo) -> None:
-    out_path = None
     write_header = False
     for path in DATA_PATH.iterdir():
         if path.name.startswith(f"{row.id}_"):
@@ -62,13 +61,12 @@ def dump_row(date: str, row: GameInfo) -> None:
         write_header = True
         print(f"Creating new file: {out_path.name}")
 
-    playtime = row.playtime if row.playtime is not None else 0.0
     with out_path.open('a') as f:
         writer = csv.writer(f)
         if write_header:
             writer.writerow(["date", "playtime"])
-        writer.writerow([date, playtime])
-        print(f"{row.name}: {playtime}")
+        writer.writerow([date, row.playtime])
+        print(f"{row.name}: {row.playtime}")
 
 
 if __name__ == '__main__':

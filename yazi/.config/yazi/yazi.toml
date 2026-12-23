@@ -121,12 +121,16 @@ mime = "application/sqlite3"
 run  = 'faster-piper -- sqlite3 "$1" ".schema --indent"'
 
 [[plugin.prepend_previewers]]
-url = "*.csv"
-run = 'faster-piper -- bat -p --color=always "$1"'
-
-[[plugin.prepend_previewers]]
 url = "*.md"
 run = 'faster-piper -- CLICOLOR_FORCE=1 glow -w=$w -s=dark "$1"'
+
+[[plugin.prepend_previewers]]
+url = "*.csv"
+run = 'faster-piper -- rich --csv -j --force-terminal --width $w "$1"'
+
+# [[plugin.prepend_previewers]]
+# url = "*.csv"
+# run = 'faster-piper -- bat -p --color=always "$1"'
 
 [[plugin.prepend_previewers]]
 url = "*.{pkl,pickle}"
